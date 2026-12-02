@@ -1,0 +1,28 @@
+{
+  "keywords": [
+    "Hot Wheels",
+    "Treasure Hunt",
+    "Super Treasure Hunt",
+    "TH",
+    "STH",
+    "Mainline",
+    "Premium",
+    "Skyline",
+    "Nissan GT-R",
+    "Supra",
+    "Porsche",
+    "Ferrari",
+    "Lamborghini",
+    "Mazda",
+    "BMW",
+    "Mercedes",
+    "Honda",
+    "Toyota"
+  ],
+  "exclude": [
+    "keychain",
+    "sticker",
+    "track",
+    "toy set"
+  ]
+}
