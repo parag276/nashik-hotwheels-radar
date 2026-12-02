@@ -1,0 +1,21 @@
+name: Telegram Connection Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  telegram-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Telegram test message
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          PINCODE: ${{ secrets.PINCODE }}
+        run: |
+          curl --fail --silent --show-error \
+            --request POST \
+            --data-urlencode "chat_id=$CHAT_ID" \
+            --data-urlencode "text=Hot Wheels Radar connected! Nashik PIN: $PINCODE. Telegram alerts are working." \
+            "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage"
+            
